@@ -1,0 +1,43 @@
+# Build
+Build/
+out/
+build/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.exe
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.vcxproj*
+Debug/
+Release/
+RelWithDebInfo/
+
+# Engine submodule
+B3DFramework/
+
+# Assets (generated/imported)
+Data/Assets/Imported/
+Data/Assets/Cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+Logs/
+
+# Config (local overrides)
+Data/Config/local.*
