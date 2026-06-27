@@ -1,0 +1,3 @@
+[submodule "Engine/TucanoEngine"]
+	path = Engine/TucanoEngine
+	url = https://github.com/SombraDev07/TucanoEngine.git

@@ -22,8 +22,10 @@ Debug/
 Release/
 RelWithDebInfo/
 
-# Engine submodule
-B3DFramework/
+# Engine submodule build artifacts
+Engine/*/Build/
+Engine/*/bin/
+Engine/*/out/
 
 # Assets (generated/imported)
 Data/Assets/Imported/
